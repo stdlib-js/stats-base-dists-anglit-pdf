@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-18)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
@@ -34,6 +34,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`f9f82dd`](https://github.com/stdlib-js/stdlib/commit/f9f82ddeb8ece9f180fd70339c03ee4eff5ae1e0) - **refactor:** use `constants/float64/nan` in `stats/base/dists/anglit/pdf` [(#17658)](https://github.com/stdlib-js/stdlib/pull/17658) _(by Debojit Dey)_
 -   [`1706793`](https://github.com/stdlib-js/stdlib/commit/170679376e8f8f572cc8f20da9c7406f51e6fbf0) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`fda1b2d`](https://github.com/stdlib-js/stdlib/commit/fda1b2dcb8178238aec1f4abb2c03be218ba5800) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`6aad72c`](https://github.com/stdlib-js/stdlib/commit/6aad72c2bcd622da9b9f2f3ff9d67daea5b895bd) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
@@ -51,8 +52,9 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
+-   Debojit Dey
 -   Neeraj Pathak
 -   Paradox
 -   Philipp Burckhardt
